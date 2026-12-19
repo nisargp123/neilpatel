@@ -1,6 +1,24 @@
-# Neil Patel — Portfolio
+# Neil Patel — Data Science Portfolio
 
-A minimalist personal portfolio built with Next.js App Router, TypeScript, Tailwind CSS, and Framer Motion. Compatible with Vercel Hobby; no backend or paid services.
+[GitHub profile](https://github.com/nisargp123) · [LinkedIn](https://linkedin.com/in/neilpa) · [Résumé (PDF)](public/Neil_Patel_Resume.pdf)
+
+Personal portfolio showcasing my work in financial modeling, data science, machine learning, business analytics, and research. I am pursuing a B.S. in Data Science at UNC–Chapel Hill (expected May 2027).
+
+## Featured project
+
+### HomeOpt — Mortgage Financing Optimizer
+
+[Live demo](https://homeopt.vercel.app/) · [Source code](https://github.com/nisargp123/homeopt)
+
+A financial modeling application that uses constrained grid search and interactive visualizations to compare feasible mortgage allocations. Includes tested amortization calculations, lender quote handling, and advanced cost/liquidity trade-offs.
+
+## Technical implementation
+
+- Next.js App Router, React, and TypeScript
+- Tailwind CSS and responsive layout
+- Framer Motion with reduced-motion support
+- Centralized portfolio content and verified project links
+- No backend or paid services required
 
 ## Development
 
@@ -17,6 +35,4 @@ Edit `src/content/portfolio.ts` for verified personal details, project descripti
 
 Reusable components live in `src/components/portfolio.tsx`. Theme tokens and responsive styles live in `src/app/globals.css`. SEO metadata is in `src/app/layout.tsx`; configure canonical and social image URLs when a production domain is approved. Theme defaults to dark and saves explicit selections locally. Motion respects reduced-motion preferences.
 
-HomeOpt is a coming-soon project developed in a separate repository. Its illustration is conceptual, not empirical. No HomeOpt functionality is implemented here.
-
-No deployment has been performed. The existing Git remote is preserved.
+HomeOpt is implemented in its own repository; this site links to the live application and source code.
